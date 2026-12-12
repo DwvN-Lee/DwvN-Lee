@@ -175,7 +175,7 @@ uses: Platane/snk/svg-only@v3
 outputs:
   - dist/github-contribution-grid-snake.svg
   - dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-target_branch: output  # raw.githubusercontent.com/DvwN-Lee/DvwN-Lee/output/...
+target_branch: output  # raw.githubusercontent.com/DwvN-Lee/DwvN-Lee/output/...
 ```
 
 **활성화 방법**: GitHub Push 후 Actions 탭에서 "Generate Snake Animation" 수동 실행 1회 필요.

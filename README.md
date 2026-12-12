@@ -23,7 +23,7 @@
   <a href="mailto:dongju101101@gmail.com">
     <img src="https://img.shields.io/badge/Email-0D1B2A?logo=Gmail&logoColor=7EB8DA&style=for-the-badge"/>
   </a>
-  <a href="https://github.com/DvwN-Lee">
+  <a href="https://github.com/DwvN-Lee">
     <img src="https://img.shields.io/badge/GitHub-0D1B2A?logo=GitHub&logoColor=7EB8DA&style=for-the-badge"/>
   </a>
 </p>
