@@ -5,18 +5,6 @@
   </a>
 </div>
 
-
-
-<!--Introduction-->
-<h2 align="center">INTRODUCTION</h2>
-
-<p align="center">
-  <b>AI Agent 시스템 설계 및 구축</b>에 집중하고 있습니다.
-  <br />
-  <b>MCP Server</b> 개발, <b>Agent 오케스트레이션</b> 시스템을 직접 설계하고 운영합니다.
-  <br />
-</p>
-
 <!--Contact-->
 <h2 align="center">CONTACT</h2>
 <p align="center">
